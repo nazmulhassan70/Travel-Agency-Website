@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perspec – Interior Design Studio</title>
+<link rel="icon" href="assets/images/ico.png" type="image/x-icon">
+<link href="assets/css/locomotive-scroll.min.css" rel="stylesheet" >
+<link href="assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/media-queries.css" rel="stylesheet">
+<link href="assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="line-loader"></div>
+  </div>
+</div>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+        <a class="logo" href="index.html"><img src="assets/images/logo.png" class="logo" alt="logo"><img src="assets/images/logo-white.png" class="logo-dark" alt="logo"></a>
+        <ul class="navbar-nav custom-nav" id="mobileNav">
+            <li class="nav-item home-dd">
+              <a class="nav-link" >Home <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="home-dd-menu">
+                <div class="row">
+                  <a href="index.html" class="home-dd-item">
+                    <img src="assets/images/home(1).jpg" alt="">
+                    <span>Index</span>
+                  </a>
+                  <a href="index-dark.html" class="home-dd-item">
+                    <img src="assets/images/home(2).jpg" alt="">
+                    <span>Index Dark</span>
+                  </a>
+                  <a href="index-360.html" target="_blank" class="home-dd-item">
+                    <img src="assets/images/home(3).jpg" alt="">
+                    <span>Index - 360°</span>
+                  </a>
+                  <a href="index-slider.html" class="home-dd-item">
+                    <img src="assets/images/home(4).jpg" alt="">
+                    <span>Index - Slider</span>
+                  </a>
+                  <a href="index-premium.html" class="home-dd-item">
+                    <img src="assets/images/home(5).jpg" alt="">
+                    <span>Index - Premium</span>
+                    <span class="badge">NEW</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >Pages <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a class="nav-new-item" href="about.html">About</a>
+                <a class="nav-new-item" href="shop.html">Shop</a>
+                <a class="nav-new-item" href="shop-detail.html">Shop Detail</a>
+                <a class="nav-new-item" href="services.html">Services</a>
+                <a class="nav-new-item" href="residential-service.html">Residential-Service</a>
+                <a class="nav-new-item" href="gallery-detail.html">Gallery Detail</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >News <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a href="blog.html" class="nav-new-item">Blog</a>
+                <a href="blog-detail.html" class="nav-new-item">Detail Blog</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+        </ul>
+        <a href="#contact" class="cta-nav">Get Started</a>
+        <!-- Burger -->
+        <div class="burger-menu" id="burgerMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    </div>
+</nav>
+<div data-scroll-container>
+    <!-- Hero Section -->
+    <section class="hero-slider premium-hero">
+      <div class="swiper premium-swiper">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide hero-slide" style="background-image:url('assets/images/img(8.html).jpg')">
+            <div class="hero-overlay"></div>
+            <div class="container">
+              <div class="hero-content">
+                <h1 data-swiper-parallax="-300">Curated<br><span class="highlight">Luxury Living</span></h1>
+                <p data-swiper-parallax="-200">Experience the pinnacle of sophisticated interior architecture.</p>
+                <div class="hero-cta" data-swiper-parallax="-100">
+                  <a href="#contact" class="btn-primary">Start Your Project</a>
+                  <a href="#portfolio" class="btn-secondary">View Portfolio</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide hero-slide" style="background-image:url('assets/images/img(2.html).jpg')">
+            <div class="hero-overlay"></div>
+            <div class="container">
+              <div class="hero-content">
+                <h1 data-swiper-parallax="-300">Bespoke<br><span class="highlight">Sanctuaries</span></h1>
+                <p data-swiper-parallax="-200">Personalized spaces designed for serenity and style.</p>
+                <div class="hero-cta" data-swiper-parallax="-100">
+                  <a href="#services" class="btn-primary">Our Services</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide hero-slide" style="background-image:url('assets/images/img(11.html).jpg')">
+            <div class="hero-overlay"></div>
+            <div class="container">
+              <div class="hero-content">
+                <h1 data-swiper-parallax="-300">Timeless<br><span class="highlight">Elegance</span></h1>
+                <p data-swiper-parallax="-200">Crafting environments that inspire for generations.</p>
+                <div class="hero-cta" data-swiper-parallax="-100">
+                  <a href="#virtual-tour" class="btn-primary">Explore Tour</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Navigation -->
+        <div class="hero-swiper-prev"><i class="bi bi-chevron-left"></i></div>
+        <div class="hero-swiper-next"><i class="bi bi-chevron-right"></i></div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Enhanced Stats Section -->
+    <section class="stats-enhanced" aria-label="enhanced">
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="stats-grid-enhanced">
+                <div class="stat-item-enhanced">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-plus">+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item-enhanced">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-plus">+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item-enhanced">
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-plus">+</div>
+                    <div class="stat-label">Design Awards</div>
+                </div>
+                <div class="stat-item-enhanced">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-percent">%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Services</span>
+                <h2>What We Offer</h2>
+                <p>From concept to completion, we provide comprehensive interior design solutions tailored to your vision</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-house-door"></i>
+                    </div>
+                    <h3>Residential Design</h3>
+                    <p>Create your dream home with personalized interior solutions that blend comfort, style, and functionality.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-building"></i>
+                    </div>
+                    <h3>Commercial Spaces</h3>
+                    <p>Transform offices, retail spaces, and hospitality venues into inspiring environments that drive success.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h3>Renovation</h3>
+                    <p>Breathe new life into existing spaces with thoughtful redesigns that maximize potential and value.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+                    <h3>Color Consultation</h3>
+                    <p>Expert guidance on color palettes and finishes to create the perfect mood and atmosphere.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-lamp"></i>
+                    </div>
+                    <h3>Furniture Selection</h3>
+                    <p>Curated furniture and decor pieces that perfectly complement your space and lifestyle.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-bounding-box"></i>
+                    </div>
+                    <h3>Space Planning</h3>
+                    <p>Optimize your layout with strategic planning that enhances flow, function, and aesthetics.</p>
+                    <a href="#" class="service-link">Learn more <i class="bi bi-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Collection -->
+    <section class="signature-collection" aria-label="Collection">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FF6B35;">Exclusive</span>
+                <h2 style="color: white;">Signature Collection</h2>
+                <p style="color: rgba(255,255,255,0.7);">Handpicked premium designs for the most discerning clients.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="signature-item" style="position: relative; overflow: hidden; border-radius: 20px; height: 500px;">
+                        <img src="assets/images/img(1).jpg" alt="Signature 1" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                        <div class="signature-overlay" style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 40px; background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                            <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 10px;">The Penthouse Edit</h3>
+                            <p style="color: rgba(255,255,255,0.8); margin-bottom: 20px;">Luxury redefined for skyline living.</p>
+                            <a href="#" class="btn-link" style="color: #FF6B35; text-decoration: none; font-weight: 600;">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                     <div class="row h-100">
+                        <div class="col-12 mb-4" style="height: 235px;">
+                            <div class="signature-item" style="position: relative; overflow: hidden; border-radius: 20px; height: 100%;">
+                                <img src="assets/images/img(2).jpg" alt="Signature 2" style="width: 100%; height: 100%; object-fit: cover;">
+                                <div class="signature-overlay" style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 30px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                                    <h4 style="font-family: 'Playfair Display', serif; font-size: 1.5rem;">Modern Heritage</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12" style="height: 235px;">
+                            <div class="signature-item" style="position: relative; overflow: hidden; border-radius: 20px; height: 100%;">
+                                <img src="assets/images/img(3).jpg" alt="Signature 3" style="width: 100%; height: 100%; object-fit: cover;">
+                                <div class="signature-overlay" style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 30px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                                    <h4 style="font-family: 'Playfair Display', serif; font-size: 1.5rem;">Eco-Luxe</h4>
+                                </div>
+                            </div>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Our Work</span>
+                    <h2>Recent Projects</h2>
+                    <p>Explore our latest transformations and discover what's possible for your space</p>
+                </div>
+                <!-- Filter Tabs -->
+                <div class="row mt-4 mb-4 mx-auto">
+                  <div class="col-12">
+                    <ul class="nav nav-pills gallery-filter gap-2">
+                      <li class="nav-item">
+                        <button class="nav-link active" data-filter="all">All</button>
+                      </li>
+                      <li class="nav-item">
+                        <button class="nav-link" data-filter="interior">Interior</button>
+                      </li>
+                      <li class="nav-item">
+                        <button class="nav-link" data-filter="pool">Pool</button>
+                      </li>
+                      <li class="nav-item">
+                        <button class="nav-link" data-filter="bedroom">Bedroom</button>
+                      </li>
+                      <li class="nav-item">
+                        <button class="nav-link" data-filter="view">View</button>
+                      </li>
+                      <li class="nav-item">
+                        <button class="nav-link" data-filter="360">360°</button>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item gallery-item" data-category="360" data-type="image" data-src="assets/images/img(1).jpg">
+                        <img src="assets/images/img(1).jpg" alt="Modern Living Room">
+                        <div class="portfolio-overlay">
+                            <h3>Minimalist Haven</h3>
+                            <p>Residential • Living Room</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="interior" data-type="image" data-src="assets/images/img(2).jpg">
+                        <img src="assets/images/img(2).jpg" alt="Luxury Bedroom">
+                        <div class="portfolio-overlay">
+                            <h3>Urban Sanctuary</h3>
+                            <p>Residential • Bedroom</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="interior" data-type="image" data-src="assets/images/img(3).jpg">
+                        <img src="assets/images/img(3).jpg" alt="Modern Kitchen">
+                        <div class="portfolio-overlay">
+                            <h3>Chef's Paradise</h3>
+                            <p>Residential • Kitchen</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="pool" data-type="image" data-src="assets/images/img(4).jpg">
+                        <img src="assets/images/img(4).jpg" alt="Office Space">
+                        <div class="portfolio-overlay">
+                            <h3>Creative Workspace</h3>
+                            <p>Commercial • Office</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="pool" data-type="image" data-src="assets/images/img(5).jpg">
+                        <img src="assets/images/img(5).jpg" alt="Luxury Bathroom">
+                        <div class="portfolio-overlay">
+                            <h3>Serene Retreat</h3>
+                            <p>Residential • Bathroom</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="bedroom" data-type="image" data-src="assets/images/img(6).jpg">
+                        <img src="assets/images/img(7).jpg" alt="Cozy Reading Corner">
+                        <div class="portfolio-overlay">
+                            <h3>Quiet Corner</h3>
+                            <p>Residential • Study Room</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="bedroom" data-type="image" data-src="assets/images/img(8).jpg">
+                        <img src="assets/images/img(8).jpg" alt="Cafe Interior">
+                        <div class="portfolio-overlay">
+                            <h3>Warm Brew</h3>
+                            <p>Hospitality • Café</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="view" data-type="image" data-src="assets/images/img(9).jpg">
+                        <img src="assets/images/img(9).jpg" alt="Retail Store Interior">
+                        <div class="portfolio-overlay">
+                            <h3>Modern Retail</h3>
+                            <p>Commercial • Store</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item gallery-item" data-category="360" data-type="image" data-src="assets/images/img(10).jpg">
+                        <img src="assets/images/img(10).jpg" alt="Hotel Lobby">
+                        <div class="portfolio-overlay">
+                            <h3>Grand Welcome</h3>
+                            <p>Hospitality • Hotel Lobby</p>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+    
+    <!-- Banner -->
+    <section class="banner-section">
+        <div class="container">
+            <div class="banner-container">
+                <div class="banner-content">
+                    <div class="banner-text">
+                        <h3>Special Offer: Get 20% Off Your First Project</h3>
+                        <p>Limited time offer for new clients. Transform your space with our award-winning designs.</p>
+                    </div>
+                    <a href="#contact" class="banner-btn">Claim Offer Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Virtual Tour Section -->
+    <section class="virtual-tour" id="virtual-tour">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12 section-header text-center">
+                    <span class="section-tag">Experience</span>
+                    <h2>Virtual Tour</h2>
+                    <p>Step inside our completed projects and experience the transformation</p>
+                </div>
+                <div class="col-lg-12 tour-container">
+                    <div class="tour-main">
+                        <div class="tour-video">
+                            <img src="assets/images/img(5).jpg" alt="Virtual Tour Preview">
+                            <a class="play-button" data-type="pano" data-src="index-360.html">
+                                <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                                    <circle cx="40" cy="40" r="40" fill="white" opacity="0.95"/>
+                                    <path d="M32 25L55 40L32 55V25Z" fill="#FF6B35"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Explore Our Signature Projects</h3>
+                            <p>Take a 360° virtual walkthrough of our most stunning interior transformations. Experience each space as if you were there exploring textures, layouts, and finishes in immersive detail. Every project reflects our dedication to thoughtful design, precise craftsmanship, and a refined aesthetic that elevates everyday living.</p>
+                            <div class="tour-features">
+                                <div class="tour-feature">
+                                    <span class="feature-icon">
+                                        <i class="bi bi-house-door"></i>
+                                    </span>
+                                    <span>Interactive 360° Views</span>
+                                </div>
+                                <div class="tour-feature">
+                                    <span class="feature-icon">
+                                        <i class="bi bi-bounding-box"></i>
+                                    </span>
+                                    <span>Detailed Room Layouts</span>
+                                </div>
+                                <div class="tour-feature">
+                                    <span class="feature-icon">
+                                        <i class="bi bi-palette"></i>
+                                    </span>
+                                    <span>Design Inspiration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+                <p>Real stories from satisfied homeowners who trusted us with their spaces</p>
+            </div>
+            <div class="testimonials-grid swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "perspec transformed our apartment beyond our wildest dreams. The attention to detail and creative solutions they brought to our small space made it feel luxurious and functional. Absolutely worth every penny!"
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar2.jpg" alt="Sarah Johnson">
+                      <div>
+                        <h3>Sarah Johnson</h3>
+                        <p>Homeowner, Manhattan</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card featured">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "Working with perspec was an incredible experience. They listened to our needs, respected our budget, and delivered a stunning office space that our employees absolutely love. The productivity increase has been remarkable!"
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar3.jpg" alt="Michael Chen">
+                      <div>
+                        <h3>Michael Chen</h3>
+                        <p>CEO, Tech Startup</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "From the first consultation to the final reveal, the team was professional, creative, and communicative. They turned our outdated house into a modern masterpiece while keeping its original charm intact."
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar1.jpg" alt="Emily Rodriguez">
+                      <div>
+                        <h3>Emily Rodriguez</h3>
+                        <p>Homeowner, Brooklyn</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "The renovation of our restaurant was completed on time and exceeded expectations. perspec created an ambiance that perfectly reflects our brand. Our customers notice and love the new space!"
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar4.jpg" alt="James Wilson">
+                      <div>
+                        <h3>James Wilson</h3>
+                        <p>Restaurant Owner</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card featured">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "Working with perspec was an incredible experience. They listened to our needs, respected our budget, and delivered a stunning office space that our employees absolutely love. The productivity increase has been remarkable!"
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar3.jpg" alt="Michael Chen">
+                      <div>
+                        <h3>Michael Chen</h3>
+                        <p>CEO, Tech Startup</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="stars"><i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      "From the first consultation to the final reveal, the team was professional, creative, and communicative. They turned our outdated house into a modern masterpiece while keeping its original charm intact."
+                    </p>
+                    <div class="client-info">
+                      <img src="assets/images/avatar1.jpg" alt="Emily Rodriguez">
+                      <div>
+                        <h3>Emily Rodriguez</h3>
+                        <p>Homeowner, Brooklyn</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                <div class="swiper-prev">
+                  <i class="bi bi-chevron-left"></i>
+                </div>
+                <div class="swiper-next">
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="section-header">
+                        <span class="section-tag">FAQ</span>
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Everything you need to know about working with us. We combine strategic thinking, refined design, and seamless execution.</p>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How long does a typical interior design project take?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Project timelines vary depending on scope and complexity. A single room redesign typically takes 4-6 weeks, while a full home renovation can take 3-6 months. We provide a detailed timeline during our initial consultation and keep you updated throughout the process.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What is your design process?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Our process begins with a consultation to understand your vision, needs, and budget. We then create mood boards and 3D renderings for your approval. Once approved, we handle everything from furniture sourcing to installation, ensuring a seamless experience from concept to completion.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you work within specific budgets?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Absolutely! We work with a range of budgets and are transparent about costs from the start. During our consultation, we'll discuss your budget and create a plan that maximizes value while achieving your design goals. We provide detailed quotes with no hidden fees.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Can you work with my existing furniture?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! We're happy to incorporate your existing pieces into the new design. We can refresh them with new arrangements, accessories, or minor updates. This approach often saves money while maintaining sentimental pieces you love.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you offer virtual design consultations?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we offer both in-person and virtual consultations to accommodate clients anywhere. Virtual consultations are conducted via video call and include the same comprehensive service as in-person meetings, including mood boards, 3D renderings, and detailed design plans.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What makes perspec different from other design firms?</h3>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Our commitment to personalized service, attention to detail, and innovative design solutions sets us apart. We don't believe in one-size-fits-all approaches. Every project receives our full creative attention, and we maintain close communication throughout to ensure your vision becomes reality.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-header text-center">
+            <span class="section-tag">Contact Us</span>
+            <h2>Let's Start Your Project</h2>
+            <p>Get in touch with our team and let's bring your vision to life</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-intro">
+                    <h3>Get in Touch</h3>
+                    <p>Ready to transform your space? Fill out the form and our design team will reach out within 24 hours to schedule your free consultation.</p>
+                </div>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Visit Our Studio</h4>
+                            <p>123 Design Street<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri, 9AM-6PM EST</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email Us</h4>
+                            <p>hello@perspec.design<br>We reply within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Office Hours</h4>
+                            <p>Monday - Friday: 9AM - 6PM<br>Saturday: 10AM - 4PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links-contact">
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <i class="bi bi-pinterest"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType">Project Type *</label>
+                        <select id="projectType" name="projectType" required>
+                            <option value="">Select a project type</option>
+                            <option value="residential">Residential Design</option>
+                            <option value="commercial">Commercial Space</option>
+                            <option value="renovation">Renovation</option>
+                            <option value="consultation">Consultation Only</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select your budget</option>
+                            <option value="5-10k">$5,000 - $10,000</option>
+                            <option value="10-25k">$10,000 - $25,000</option>
+                            <option value="25-50k">$25,000 - $50,000</option>
+                            <option value="50-100k">$50,000 - $100,000</option>
+                            <option value="100k+">$100,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Tell us about your project *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Describe your vision, timeline, and any specific requirements..."></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter">
+                            <span>Send me design tips and project inspiration</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <span>Send Message</span>
+                        <span class="submit-icon"><i class="bi bi-chevron-right"></i></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Let's create something extraordinary together.
+Schedule a free consultation and turn your vision into a thoughtfully designed reality.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn-white">Schedule Consultation</a>
+                <a href="tel:+15551234567" class="btn-outline">Call Us Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Blog</span>
+                <h2>Design Insights & Inspiration</h2>
+                <p>Explore the latest trends, tips, and stories from the world of interior design</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/img(4).jpg" alt="Minimalist Living Room">
+                            <span class="blog-category">Design Trends</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="bi bi-calendar3"></i> Jan 15, 2026</span>
+                                <span><i class="bi bi-clock"></i> 5 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="blog-detail.html">Embracing Minimalism: Less is More in 2026</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                Discover how minimalist design continues to evolve, creating serene spaces that prioritize function and beauty without the clutter.
+                            </p>
+                            <a href="blog-detail.html" class="blog-link">
+                                Read More <i class="bi bi-chevron-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/floating(3).jpg" alt="Sustainable Materials">
+                            <span class="blog-category">Sustainability</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="bi bi-calendar3"></i> Jan 10, 2026</span>
+                                <span><i class="bi bi-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="blog-detail.html">Sustainable Materials: Building a Greener Home</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                Learn about eco-friendly materials and sustainable practices that can transform your home while protecting our planet.
+                            </p>
+                            <a href="blog-detail.html" class="blog-link">
+                                Read More <i class="bi bi-chevron-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/img(6).jpg" alt="Color Psychology">
+                            <span class="blog-category">Color Theory</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="bi bi-calendar3"></i> Jan 5, 2026</span>
+                                <span><i class="bi bi-clock"></i> 6 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="blog-detail.html">The Psychology of Color in Interior Design</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                Understand how different colors affect mood and behavior, and how to use this knowledge in your design projects.
+                            </p>
+                            <a href="blog-detail.html" class="blog-link">
+                                Read More <i class="bi bi-chevron-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <div class="logo mb-3">
+                    <img src="assets/images/logo-white.png" class="logo" alt="Perspec">
+                </div>
+                <p>
+                    Award-winning interior design studio creating timeless spaces that inspire and delight.
+                    Serving residential and commercial clients worldwide.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Services -->
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="residential-service.html">Residential Interior</a></li>
+                    <li><a href="gallery.html">Commercial Projects</a></li>
+                    <li><a href="gallery.html">Renovation & Styling</a></li>
+                    <li><a href="index-360.html">360° Virtual Tour</a></li>
+                </ul>
+            </div>
+            <!-- Company -->
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Insights & Blog</a></li>
+                    <li><a href="gallery.html">Our Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:hello@perspec.design">hello@perspec.design</a></li>
+                    <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+                    <li><span>123 Design Street</span></li>
+                    <li><span>New York, NY 10001</span></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Perspec Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+</div>
+
+<!-- Back to Top -->
+<a id="backToTop" class="back-to-top">
+  <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- Lightbox -->
+<div class="gallery-lightbox" id="galleryLightbox">
+  <div class="lightbox-overlay"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose">
+      <i class="bi bi-x-lg"></i>
+    </button>
+
+    <img id="lightboxImage" src="#" alt="">
+    <iframe id="lightboxPano" src="#" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- Toggle Dark -->
+<label class="theme-toggle" for="dark-toggle" title="Toggle dark mode">
+    <input type="checkbox" id="dark-toggle" hidden>
+    <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+        <span class="toggle-icon toggle-icon--sun">
+            <i class="bi bi-sun-fill"></i> 
+        </span>
+        <span class="toggle-icon toggle-icon--moon">
+            <i class="bi bi-moon-fill"></i>
+        </span>
+    </span>
+</label>
+
+<script src="assets/js/locomotive-scroll.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/mainpanorama.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  if (typeof Swiper !== 'undefined' && document.querySelector('.premium-swiper')) {
+    new Swiper('.premium-swiper', {
+      loop: true,
+      speed: 1500,
+      parallax: true,
+      effect: 'creative',
+      creativeEffect: {
+        prev: {
+          shadow: true,
+          translate: [0, 0, -400],
+        },
+        next: {
+          translate: ['100%', 0, 0],
+        },
+      },
+      autoplay: {
+        delay: 6000,
+        disableOnInteraction: false
+      },
+      pagination: {
+        el: '.hero-slider .swiper-pagination',
+        clickable: true
+      },
+      navigation: {
+        nextEl: '.hero-swiper-next',
+        prevEl: '.hero-swiper-prev'
+      }
+    });
+  }
+</script>
+</body>
+ 
+</html>

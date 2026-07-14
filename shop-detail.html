@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perspec – Interior Design Studio</title>
+<link rel="icon" href="assets/images/ico.png" type="image/x-icon">
+<link href="assets/css/locomotive-scroll.min.css" rel="stylesheet" >
+<link href="assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/media-queries.css" rel="stylesheet">
+<link href="assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="line-loader"></div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+        <a class="logo" href="index.html"><img src="assets/images/logo.png" class="logo" alt="logo"><img src="assets/images/logo-white.png" class="logo-dark" alt="logo"></a>
+        <ul class="navbar-nav custom-nav" id="mobileNav">
+            <li class="nav-item home-dd">
+              <a class="nav-link" >Home <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="home-dd-menu">
+                <div class="row">
+                  <a href="index.html" class="home-dd-item">
+                    <img src="assets/images/home(1).jpg" alt="">
+                    <span>Index</span>
+                  </a>
+                  <a href="index-dark.html" class="home-dd-item">
+                    <img src="assets/images/home(2).jpg" alt="">
+                    <span>Index Dark</span>
+                  </a>
+                  <a href="index-360.html" target="_blank" class="home-dd-item">
+                    <img src="assets/images/home(3).jpg" alt="">
+                    <span>Index - 360°</span>
+                  </a>
+                  <a href="index-slider.html" class="home-dd-item">
+                    <img src="assets/images/home(4).jpg" alt="">
+                    <span>Index - Slider</span>
+                  </a>
+                  <a href="index-premium.html" class="home-dd-item">
+                    <img src="assets/images/home(5).jpg" alt="">
+                    <span>Index - Premium</span>
+                    <span class="badge">NEW</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >Pages <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a class="nav-new-item" href="about.html">About</a>
+                <a class="nav-new-item" href="shop.html">Shop</a>
+                <a class="nav-new-item" href="shop-detail.html">Shop Detail</a>
+                <a class="nav-new-item" href="services.html">Services</a>
+                <a class="nav-new-item" href="residential-service.html">Residential-Service</a>
+                <a class="nav-new-item" href="gallery-detail.html">Gallery Detail</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >News <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a href="blog.html" class="nav-new-item">Blog</a>
+                <a href="blog-detail.html" class="nav-new-item">Detail Blog</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+        </ul>
+        <a href="contact.html" class="cta-nav">Get Started</a>
+        <!-- Burger -->
+        <div class="burger-menu" id="burgerMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    </div>
+</nav>
+
+<div data-scroll-container>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg-image" style="background-image: url('assets/images/img(3.html).jpg')"></div>
+        <div class="header-overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="header-content">
+                    <div class="bread-title">
+                        <h2>Product Detail</h2>
+                    </div>
+                    <nav class="breadcrumb" data-scroll data-scroll-speed="0.5">
+                        <a href="index.html">Home</a>
+                        <span class="separator">/</span>
+                        <a href="shop.html">Shop</a>
+                        <span class="separator">/</span>
+                        <span class="current">Velvet Lounge Chair</span>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Section -->
+    <section class="shop-detail-section pb-5" aria-label="Product Detail">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <!-- Product Image -->
+                <div class="col-lg-6">
+                    <div class="product-image-large mb-4">
+                        <img src="assets/images/img(2).jpg" alt="Velvet Lounge Chair" class="img-fluid rounded-3 w-100" style="object-fit: cover; height: 500px;">
+                    </div>
+                    <div class="row g-product-shop">
+                        <div class="col-3 product-shop-list">
+                            <img src="assets/images/img(2).jpg" alt="Thumb 1" class="img-fluid cursor-pointer opacity-75 hover-opacity-100">
+                        </div>
+                        <div class="col-3 product-shop-list">
+                            <img src="assets/images/floating(1).jpg" alt="Thumb 2" class="img-fluid cursor-pointer">
+                        </div>
+                        <div class="col-3 product-shop-list">
+                            <img src="assets/images/floating(2).jpg" alt="Thumb 3" class="img-fluid cursor-pointer">
+                        </div>
+                        <div class="col-3 product-shop-list">
+                            <img src="assets/images/floating(3).jpg" alt="Thumb 4" class="img-fluid cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="col-lg-6">
+                    <div class="product-info">
+                        <span class="badge bg-dark mb-3">New Arrival</span>
+                        <h1 class="display-5 fw-bold mb-3">Velvet Lounge Chair</h1>
+                        <div class="product-price mb-4">
+                            <span class="h2 fw-bold">$1,299.00</span>
+                        </div>
+                        
+                        <div class="product-rating mb-4 text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <span class="text-muted ms-2">(12 Reviews)</span>
+                        </div>
+
+                        <p class="lead mb-4" style="font-size: 1.1rem; opacity: 0.8;">
+                            Experience ultimate comfort with our Velvet Lounge Chair. Crafted with premium materials and designed for modern living spaces, this chair combines elegance with ergonomic support. The plush velvet upholstery offers a luxurious touch, while the sturdy frame ensures durability for years to come.
+                        </p>
+
+                        <div class="product-meta mb-4">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="fw-bold me-2">SKU:</span>
+                                <span class="text-muted">VLC-001-GRY</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="fw-bold me-2">Category:</span>
+                                <a href="#" class="text-decoration-none text-muted">Living Room</a>, 
+                                <a href="#" class="text-decoration-none text-muted ms-1">Furniture</a>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <span class="fw-bold me-2">Tags:</span>
+                                <span class="badge bg-light text-dark me-1">Modern</span>
+                                <span class="badge bg-light text-dark me-1">Comfort</span>
+                                <span class="badge bg-light text-dark">Luxury</span>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="product-actions d-flex align-items-center gap-3 mb-4">
+                            <div class="quantity-wrapper d-flex align-items-center border rounded-3 px-3 py-2">
+                                <button class="btn btn-link text-dark p-0" type="button"><i class="bi bi-dash"></i></button>
+                                <input type="number" class="form-control border-0 text-center mx-2 bg-none" value="1" min="1" style="width: 50px;">
+                                <button class="btn btn-link text-dark p-0" type="button"><i class="bi bi-plus"></i></button>
+                            </div>
+                            <button class="btn btn-primary px-md-5 px-0 py-3 flex-grow-1">Add to Cart</button>
+                            <button class="btn btn-outline-secondary p-3"><i class="bi bi-heart"></i></button>
+                        </div>
+                        
+                        <div class="product-shipping">
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="bi bi-truck me-2 text-warning"></i>
+                                <span>Free shipping on orders over $2,000</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-shield-check me-2 text-warning"></i>
+                                <span>2-year warranty included</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs Section -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <ul class="nav nav-tabs mb-4" id="productTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active text-dark" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" type="button" role="tab" aria-controls="description" aria-selected="true">Description</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link text-dark" id="additional-tab" data-bs-toggle="tab" data-bs-target="#additional" type="button" role="tab" aria-controls="additional" aria-selected="false">Additional Information</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link text-dark" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab" aria-controls="reviews" aria-selected="false">Reviews (12)</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content p-4 border rounded-3" id="productTabContent">
+                        <div class="tab-pane fade show active" id="description" role="tabpanel" aria-labelledby="description-tab">
+                            <h2 class="mb-4">Product Description</h2>
+                            <p>Elevate your living space with the Velvet Lounge Chair, a perfect blend of style and comfort. Its mid-century modern design features clean lines and tapered legs, making it a versatile addition to any room. The high-density foam cushioning provides exceptional support, whether you're reading a book or entertaining guests.</p>
+                            <p>The chair is upholstered in high-quality, stain-resistant velvet that feels soft to the touch and adds a sophisticated sheen to your decor. Available in multiple colors to match your personal style.</p>
+                        </div>
+                        <div class="tab-pane fade" id="additional" role="tabpanel" aria-labelledby="additional-tab">
+                            <h2 class="mb-4">Additional Information</h2>
+                            <table class="table table-bordered">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="bg-light w-25">Dimensions</th>
+                                        <td>32" H x 28" W x 30" D</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="bg-light">Weight</th>
+                                        <td>45 lbs</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="bg-light">Materials</th>
+                                        <td>Solid Wood Frame, Velvet Upholstery, High-Density Foam</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="bg-light">Assembly</th>
+                                        <td>Minimal assembly required (legs only)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="bg-light">Care Instructions</th>
+                                        <td>Spot clean with a damp cloth; vacuum regularly</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+                            <h2 class="mb-4">Customer Reviews</h2>
+                            <div class="review-item mb-4 border-bottom pb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <p class="mb-0 fw-bold">James Wilson</p>
+                                    <div class="text-warning small">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                                <span class="text-muted small d-block mb-2">October 15, 2025</span>
+                                <p class="mb-0">Absolutely love this chair! It's even more beautiful in person. The velvet is so soft and the color is rich. Very comfortable too.</p>
+                            </div>
+                            <div class="review-item">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <p class="mb-0 fw-bold">Emily Chen</p>
+                                    <div class="text-warning small">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                    </div>
+                                </div>
+                                <span class="text-muted small d-block mb-2">September 22, 2025</span>
+                                <p class="mb-0">Great quality for the price. Fits perfectly in my reading nook. Shipping was fast and assembly was easy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div class="row">
+                <div class="col-12 mb-4">
+                    <h3 class="section-title">Related Products</h3>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <img src="assets/images/img(4).jpg" alt="Minimalist Bed Frame" style="height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Minimalist Bed Frame</h3>
+                            <p class="text-muted mb-2">Bedroom</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$2,450</span>
+                                <button class="btn-link" style="border: none; background: none; cursor: pointer; color: var(--accent-color);">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <img src="assets/images/img(5).jpg" alt="Leather Armchair" style="height: 100%; object-fit: cover;">
+                             <div class="badge bg-warning text-white position-absolute top-0 start-0 m-3 px-3 py-2">Sale</div>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Leather Armchair</h3>
+                            <p class="text-muted mb-2">Living Room</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span>$850</span>
+                                    <span style="text-decoration: line-through; color: #aaa; margin-left: 5px;">$1,100</span>
+                                </div>
+                                <button class="btn-link" style="border: none; background: none; cursor: pointer; color: var(--accent-color);">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                 <!-- Product 6 -->
+                 <div class="col-lg-4 col-md-6">
+                     <div class="project-card h-100">
+                         <div class="project-image" style="height: 300px; position: relative;">
+                             <img src="assets/images/img(10).jpg" alt="Modern Pendant Light" style="height: 100%; object-fit: cover;">
+                         </div>
+                         <div class="card-body pt-3">
+                             <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Modern Pendant Light</h3>
+                             <p class="text-muted mb-2">Lighting</p>
+                             <div class="d-flex justify-content-between align-items-center">
+                                 <span style="font-weight: 700; font-size: 1.2rem;">$450</span>
+                                 <button class="btn-link" style="border: none; background: none; cursor: pointer; color: var(--accent-color);">View Details</button>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Let's create something extraordinary together. Schedule a free consultation and turn your vision into a thoughtfully designed reality.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn-white">Schedule Consultation</a>
+                <a href="tel:+15551234567" class="btn-outline">Call Us Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <div class="logo mb-3">
+                    <img src="assets/images/logo-white.png" class="logo" alt="Perspec">
+                </div>
+                <p>
+                    Award-winning interior design studio creating timeless spaces that inspire and delight.
+                    Serving residential and commercial clients worldwide.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Services -->
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="residential-service.html">Residential Interior</a></li>
+                    <li><a href="gallery.html">Commercial Projects</a></li>
+                    <li><a href="gallery.html">Renovation & Styling</a></li>
+                    <li><a href="index-360.html">360° Virtual Tour</a></li>
+                </ul>
+            </div>
+            <!-- Company -->
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Insights & Blog</a></li>
+                    <li><a href="gallery.html">Our Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:hello@perspec.design">hello@perspec.design</a></li>
+                    <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+                    <li><span>123 Design Street</span></li>
+                    <li><span>New York, NY 10001</span></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Perspec Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</div>
+
+<!-- Back to Top -->
+<a id="backToTop" class="back-to-top">
+  <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- Lightbox -->
+<div class="gallery-lightbox" id="galleryLightbox">
+  <div class="lightbox-overlay"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose">
+      <i class="bi bi-x-lg"></i>
+    </button>
+
+    <img id="lightboxImage" src="#" alt="">
+    <iframe id="lightboxPano" src="#" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- Toggle Dark -->
+<label class="theme-toggle" for="dark-toggle" title="Toggle dark mode">
+    <input type="checkbox" id="dark-toggle" hidden>
+    <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+        <span class="toggle-icon toggle-icon--sun">
+            <i class="bi bi-sun-fill"></i> 
+        </span>
+        <span class="toggle-icon toggle-icon--moon">
+            <i class="bi bi-moon-fill"></i>
+        </span>
+    </span>
+</label>
+
+<script src="../../cdn.jsdelivr.net/npm/bootstrap%405.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/locomotive-scroll.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/detailshop.js"></script>
+</body>
+ 
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perspec – Interior Design Studio</title>
+<link rel="icon" href="assets/images/ico.png" type="image/x-icon">
+<link href="assets/css/locomotive-scroll.min.css" rel="stylesheet" >
+<link href="assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/media-queries.css" rel="stylesheet">
+<link href="assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="line-loader"></div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+        <a class="logo" href="index.html"><img src="assets/images/logo.png" class="logo" alt="logo"><img src="assets/images/logo-white.png" class="logo-dark" alt="logo"></a>
+        <ul class="navbar-nav custom-nav" id="mobileNav">
+            <li class="nav-item home-dd">
+              <a class="nav-link" >Home <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="home-dd-menu">
+                <div class="row">
+                  <a href="index.html" class="home-dd-item">
+                    <img src="assets/images/home(1).jpg" alt="">
+                    <span>Index</span>
+                  </a>
+                  <a href="index-dark.html" class="home-dd-item">
+                    <img src="assets/images/home(2).jpg" alt="">
+                    <span>Index Dark</span>
+                  </a>
+                  <a href="index-360.html" target="_blank" class="home-dd-item">
+                    <img src="assets/images/home(3).jpg" alt="">
+                    <span>Index - 360°</span>
+                  </a>
+                  <a href="index-slider.html" class="home-dd-item">
+                    <img src="assets/images/home(4).jpg" alt="">
+                    <span>Index - Slider</span>
+                  </a>
+                  <a href="index-premium.html" class="home-dd-item">
+                    <img src="assets/images/home(5).jpg" alt="">
+                    <span>Index - Premium</span>
+                    <span class="badge">NEW</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >Pages <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a class="nav-new-item" href="about.html">About</a>
+                <a class="nav-new-item" href="shop.html">Shop</a>
+                <a class="nav-new-item" href="shop-detail.html">Shop Detail</a>
+                <a class="nav-new-item" href="services.html">Services</a>
+                <a class="nav-new-item" href="residential-service.html">Residential-Service</a>
+                <a class="nav-new-item" href="gallery-detail.html">Gallery Detail</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item nav-new-dd">
+              <a class="nav-link" >News <i class="bi bi-chevron-down ms-1"></i></a>
+              <div class="nav-new-menu">
+                <a href="blog.html" class="nav-new-item">Blog</a>
+                <a href="blog-detail.html" class="nav-new-item">Detail Blog</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+        </ul>
+        <a href="contact.html" class="cta-nav">Get Started</a>
+        <!-- Burger -->
+        <div class="burger-menu" id="burgerMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    </div>
+</nav>
+
+<div data-scroll-container>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg-image" style="background-image: url('assets/images/img(3.html).jpg')"></div>
+        <div class="header-overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="header-content">
+                    <div class="bread-title">
+                        <h2>Shop</h2>
+                    </div>
+                    <nav class="breadcrumb" data-scroll data-scroll-speed="0.5">
+                        <a href="index.html">Home</a>
+                        <span class="separator">/</span>
+                        <span class="current">Shop</span>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section pb-5" aria-label="Shop">
+        <div class="container">
+            <!-- Shop Intro -->
+            <div class="row mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="service-intro-content">
+                        <span class="service-subtitle mb-1">Curated Collection</span>
+                        <h2 class="service-main-title">Exclusive Furniture</h2>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-intro-text">
+                        <p>Bring the Perspec aesthetic into your own home with our hand-selected collection of furniture, lighting, and accessories. Each piece is chosen for its quality, craftsmanship, and timeless design.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="row g-4 mb-5">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(2).jpg" alt="Velvet Lounge Chair" style="height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="badge bg-dark text-white position-absolute top-0 start-0 m-3 px-3 py-2">New Arrival</div>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Velvet Lounge Chair</a></h3>
+                            <p class="text-muted mb-2">Living Room</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$1,299</span>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(4).jpg" alt="Minimalist Bed Frame" style="height: 100%; object-fit: cover;">
+                            </a>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Minimalist Bed Frame</a></h3>
+                            <p class="text-muted mb-2">Bedroom</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$2,450</span>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(6).jpg" alt="Marble Dining Table" style="height: 100%; object-fit: cover;">
+                            </a>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Marble Dining Table</a></h3>
+                            <p class="text-muted mb-2">Dining Room</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$3,800</span>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(9).jpg" alt="Artisan Ceramic Vase" style="height: 100%; object-fit: cover;">
+                            </a>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Artisan Ceramic Vase</a></h3>
+                            <p class="text-muted mb-2">Decor</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$125</span>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(5).jpg" alt="Leather Armchair" style="height: 100%; object-fit: cover;">
+                            </a>
+                             <div class="badge bg-warning text-white position-absolute top-0 start-0 m-3 px-3 py-2">Sale</div>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Leather Armchair</a></h3>
+                            <p class="text-muted mb-2">Living Room</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span>$850</span>
+                                    <span style="text-decoration: line-through; color: #aaa; margin-left: 5px;">$1,100</span>
+                                </div>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card h-100">
+                        <div class="project-image" style="height: 300px; position: relative;">
+                            <a href="shop-detail.html">
+                                <img src="assets/images/img(10).jpg" alt="Modern Pendant Light" style="height: 100%; object-fit: cover;">
+                            </a>
+                        </div>
+                        <div class="card-body pt-3">
+                            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;"><a href="shop-detail.html" class="text-decoration-none text-dark">Modern Pendant Light</a></h3>
+                            <p class="text-muted mb-2">Lighting</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span style="font-weight: 700; font-size: 1.2rem;">$450</span>
+                                <a href="shop-detail.html" class="btn-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center">
+                    <nav aria-label="Shop pagination">
+                      <ul class="pagination">
+                        <li class="page-item disabled">
+                          <a class="page-link" href="#" tabindex="-1">Previous</a>
+                        </li>
+                        <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item">
+                          <a class="page-link" href="#">Next</a>
+                        </li>
+                      </ul>
+                    </nav>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Let's create something extraordinary together. Schedule a free consultation and turn your vision into a thoughtfully designed reality.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn-white">Schedule Consultation</a>
+                <a href="tel:+15551234567" class="btn-outline">Call Us Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <div class="logo mb-3">
+                    <img src="assets/images/logo-white.png" class="logo" alt="Perspec">
+                </div>
+                <p>
+                    Award-winning interior design studio creating timeless spaces that inspire and delight.
+                    Serving residential and commercial clients worldwide.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Services -->
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="residential-service.html">Residential Interior</a></li>
+                    <li><a href="gallery.html">Commercial Projects</a></li>
+                    <li><a href="gallery.html">Renovation & Styling</a></li>
+                    <li><a href="index-360.html">360° Virtual Tour</a></li>
+                </ul>
+            </div>
+            <!-- Company -->
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Insights & Blog</a></li>
+                    <li><a href="gallery.html">Our Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:hello@perspec.design">hello@perspec.design</a></li>
+                    <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+                    <li><span>123 Design Street</span></li>
+                    <li><span>New York, NY 10001</span></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Perspec Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</div>
+
+<!-- Back to Top -->
+<a id="backToTop" class="back-to-top">
+  <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- Lightbox -->
+<div class="gallery-lightbox" id="galleryLightbox">
+  <div class="lightbox-overlay"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose">
+      <i class="bi bi-x-lg"></i>
+    </button>
+
+    <img id="lightboxImage" src="#" alt="">
+    <iframe id="lightboxPano" src="#" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- Toggle Dark -->
+<label class="theme-toggle" for="dark-toggle" title="Toggle dark mode">
+    <input type="checkbox" id="dark-toggle" hidden>
+    <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+        <span class="toggle-icon toggle-icon--sun">
+            <i class="bi bi-sun-fill"></i> 
+        </span>
+        <span class="toggle-icon toggle-icon--moon">
+            <i class="bi bi-moon-fill"></i>
+        </span>
+    </span>
+</label>
+
+<script src="assets/js/locomotive-scroll.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+ 
+</html>
